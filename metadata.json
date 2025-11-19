@@ -1,0 +1,7 @@
+{
+  "name": "nexstartz brand ai",
+  "description": "An AI-powered suite by nexstartz to help you generate, check, and analyze your business brand. Get brand name ideas, check for trademarks, domain availability, analyze competitors, and generate catchy slogans.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
